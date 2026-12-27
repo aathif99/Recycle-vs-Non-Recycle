@@ -12,8 +12,6 @@ Developed for **ICT3212 – Artificial Intelligence**, Department of Computing, 
 | `implementation_2.ipynb` | Improved CNN model notebook (4 convolutional blocks, L2 regularization, Dropout, EarlyStopping, custom Adam LR) |
 | `model_1.h5` | Saved Keras model from Implementation 1 (Baseline CNN) |
 | `model_2.h5` | Saved Keras model from Implementation 2 (Improved CNN) |
-| `implentation_01.docx` | Summary report for Implementation 1 |
-| `implentation_02.docx` | Summary report for Implementation 2 (comparison, overfitting analysis, final results) |
 
 ## Dataset
 
