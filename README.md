@@ -91,13 +91,3 @@ prob = model.predict(x)[0][0]
 label = "Recyclable" if prob >= 0.5 else "Non-Recyclable"
 print(f"Prediction: {label} ({prob:.4f})")
 ```
-
-## Team – NueroNet
-
-| Name | Registration Number | Index No |
-| --- | --- | --- |
-| M. N. F Laiza | ICT/2022/117 | 5719 |
-| M. A. F Nuha | ICT/2022/106 | 5709 |
-| M. F. R Azara | ICT/2022/009 | 5617 |
-| M. T. M Aathif | ICT/2022/129 | 5730 |
-| G. C. P. A Hemasiri | ICT/2022/067 | 5671 |
